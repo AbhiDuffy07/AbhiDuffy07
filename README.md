@@ -1,7 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=200&section=header&text=Abhay%20Sharma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Product%20Engineer%20%C2%B7%20Full-Stack%20%26%20Mobile%20Developer&descSize=18&descAlignY=58" alt="Abhay Sharma" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=140&section=header" alt="" width="100%" />
 </p>
+
+<h1 align="center">Hi 👋, I'm Abhay Sharma</h1>
+<h3 align="center">AI Product Engineer · Full-Stack & Mobile Developer</h3>
 
 <p align="center">
   <a href="https://github.com/AbhiDuffy07">
@@ -143,10 +146,6 @@ I use **Claude Code** every day, with written rules it has to follow: plan first
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AbhiDuffy07&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiDuffy07&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution graph" width="100%" />
 </p>
 
 <p align="center">
