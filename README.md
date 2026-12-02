@@ -28,6 +28,18 @@ I'm looking for internships and graduate roles for 2027.
 | **[SwiftCart](https://github.com/AbhiDuffy07/SwiftCart)** | E-commerce app with authentication, order tracking, Stripe payments, wishlist and an offline cart. | Node.js, Express, MongoDB, Stripe |
 | **[Viva eLib](https://github.com/AbhiDuffy07/Viva_eLib)** | Library management system with role-based APIs, a borrowing queue, late fees and an admin dashboard. | React, Django, MySQL |
 
+<details>
+<summary><b>VoyageHub v2: highlights</b></summary>
+<br/>
+
+- Day plans are assembled only from a verified catalogue of places, so the app never shows invented attractions or prices.
+- Every AI-generated plan is validated against a schema and a set of rules (number of days, valid places, time limits). An invalid plan gets one repair attempt, then a rule-based planner takes over.
+- AI provider fallback chain with timeouts, so one provider going down doesn't break planning.
+- Supabase Postgres with row-level security on every table; money stored as integer minor units with its currency.
+- 800+ automated tests (Jest, React Native Testing Library, pytest) running in GitHub Actions CI.
+
+</details>
+
 ### Experience
 
 - **Android App Developer Intern**, ISKCON Bangalore IT Department · Aug–Nov 2025<br/>
@@ -43,6 +55,19 @@ I'm looking for internships and graduate roles for 2027.
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,cpp,react,nodejs,express,fastapi,flask,django&perline=11" alt="Languages and frameworks" /><br/>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,git,github,vercel,androidstudio,postman&perline=11" alt="Databases and tools" />
 </p>
+
+### Currently learning
+
+- **Cloud:** deploying back ends with Docker and Google Cloud Run
+- **Mobile:** performance, offline support and testing in React Native
+- **Fundamentals:** data structures and algorithms, system design
+
+### Certifications
+
+- Infosys Springboard: Java, Python, DevOps
+- Great Learning: SQL, Cloud Computing
+- IBM SkillsBuild: Artificial Intelligence
+- Credly: AI Fundamentals
 
 ### GitHub activity
 
