@@ -17,22 +17,22 @@
 <ellipse cx="300" cy="215" rx="250" ry="135" fill="#fff"/></g>
 <path d="M22 20 L578 26 L572 400 L18 396 Z" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
 <g class="pop"><path d="M150 96 C150 60 200 44 290 44 C390 44 440 62 440 98 C440 132 392 150 300 150 C278 150 262 149 248 147 L200 186 L214 143 C172 136 150 120 150 96 Z" fill="#fff" stroke="#111" stroke-width="3"/>
-<text x="295" y="92" text-anchor="middle" class="h" font-size="30" fill="#111">yo! i'm Abhay.</text>
-<text x="295" y="124" text-anchor="middle" class="h" font-size="20" fill="#333">i build apps &amp; break them.</text></g>
+<text x="295" y="92" text-anchor="middle" class="h" font-size="30" fill="#111">Hi, I'm Abhay.</text>
+<text x="295" y="124" text-anchor="middle" class="h" font-size="20" fill="#333">I build web and mobile apps.</text></g>
 <text x="300" y="268" text-anchor="middle" class="b" font-size="74" fill="#111" letter-spacing="3">ABHAY SHARMA</text>
-<text x="300" y="306" text-anchor="middle" class="h" font-size="22" fill="#111">software engineer in training · bengaluru</text>
+<text x="300" y="306" text-anchor="middle" class="h" font-size="22" fill="#111">Aspiring Software Engineer · Bengaluru</text>
 <g class="shake"><text x="470" y="372" text-anchor="middle" class="b" font-size="54" fill="#fff" stroke="#111" stroke-width="7" paint-order="stroke" letter-spacing="2">BUILD!!</text></g>
 
 <path d="M600 22 L882 18 L886 196 L604 202 Z" fill="url(#dots)" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
 <rect x="626" y="44" width="236" height="96" fill="#fff" stroke="#111" stroke-width="2.5" transform="rotate(-2 744 92)"/>
-<g class="in" style="animation-delay:.9s"><text x="744" y="80" text-anchor="middle" class="h" font-size="22" fill="#111" transform="rotate(-2 744 92)">final-year CSE student.</text>
-<text x="744" y="112" text-anchor="middle" class="h" font-size="22" fill="#111" transform="rotate(-2 744 92)">powered by chai &amp; anime.</text></g>
-<text x="744" y="176" text-anchor="middle" class="b" font-size="30" fill="#111" letter-spacing="2" transform="rotate(-2 744 176)">EP. 07</text>
+<g class="in" style="animation-delay:.9s"><text x="744" y="80" text-anchor="middle" class="h" font-size="22" fill="#111" transform="rotate(-2 744 92)">B.E. Computer Science</text>
+<text x="744" y="112" text-anchor="middle" class="h" font-size="22" fill="#111" transform="rotate(-2 744 92)">Atria Institute of Tech · 2027</text></g>
+<text x="744" y="176" text-anchor="middle" class="b" font-size="30" fill="#111" letter-spacing="2" transform="rotate(-2 744 176)">CLASS OF 2027</text>
 
 <path d="M606 220 L884 214 L880 400 L600 396 Z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
 <rect x="606" y="220" width="276" height="60" fill="url(#dots2)" opacity=".55"/>
-<text x="742" y="260" text-anchor="middle" class="b" font-size="28" fill="#111" letter-spacing="2">NEXT EPISODE:</text>
-<g class="in" style="animation-delay:1.4s"><text x="742" y="318" text-anchor="middle" class="h" font-size="24" fill="#111">shipping VoyageHub v2</text>
-<text x="742" y="352" text-anchor="middle" class="h" font-size="20" fill="#444">(a travel app that doesn't lie to you)</text>
+<text x="742" y="260" text-anchor="middle" class="b" font-size="28" fill="#111" letter-spacing="2">CURRENT PROJECT</text>
+<g class="in" style="animation-delay:1.4s"><text x="742" y="318" text-anchor="middle" class="h" font-size="24" fill="#111">VoyageHub v2</text>
+<text x="742" y="352" text-anchor="middle" class="h" font-size="20" fill="#444">(AI travel planner, in progress)</text>
 <text x="742" y="384" text-anchor="middle" class="h" font-size="18" fill="#666">to be continued...</text></g>
 </svg>
