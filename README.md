@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhay-sharma-127034301/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhaysharma.1067@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/AbhiDuffy07/LeetCode"><img src="https://img.shields.io/badge/LeetCode-150%2B_solved-111111?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <img src="https://komarev.com/ghpvc/?username=AbhiDuffy07&style=for-the-badge&color=111111&label=visitors" alt="Visitors" />
+  <a href="https://www.linkedin.com/in/abhay-sharma-127034301/"><img src="https://img.shields.io/badge/LinkedIn-F7F5EF?style=for-the-badge&logo=linkedin&logoColor=111111" alt="LinkedIn" /></a>
+  <a href="mailto:abhaysharma.1067@gmail.com"><img src="https://img.shields.io/badge/Email-F7F5EF?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email" /></a>
+  <a href="https://github.com/AbhiDuffy07/LeetCode"><img src="https://img.shields.io/badge/LeetCode-150%2B_solved-F7F5EF?style=for-the-badge&logo=leetcode&logoColor=111111&labelColor=F7F5EF" alt="LeetCode" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AbhiDuffy07&style=for-the-badge&color=F7F5EF&labelColor=111111&label=visitors" alt="Visitors" />
 </p>
 
 ## 💬 the short version
