@@ -1,7 +1,7 @@
 <h1 align="center">Abhay Sharma</h1>
 
 <p align="center">
-  Aspiring Software Engineer · B.E. Computer Science, Atria Institute of Technology (2027) · Bengaluru
+  B.E. Computer Science, Atria Institute of Technology (2027) · Bengaluru
 </p>
 
 <p align="center">
@@ -14,9 +14,9 @@
 
 ### About
 
-I'm a final-year Computer Science student who builds web and mobile applications, from React Native front ends to Python and Node.js back ends. My current focus is **VoyageHub**, a travel planner that builds trip plans from verified data within the user's budget.
+I'm a final-year Computer Science student. I'm most interested in **mobile app development** and **cloud**: I build apps with React Native, write the back ends behind them in Python and Node.js, and I'm learning how to deploy and run them in the cloud. My current focus is **VoyageHub**, a travel planner that builds trip plans from verified data within the user's budget.
 
-I'm looking for software engineering internships and graduate roles for 2027.
+I'm looking for internships and graduate roles for 2027.
 
 ### Projects
 
